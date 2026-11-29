@@ -36,7 +36,7 @@ from urllib.parse import urljoin, urlsplit
 SCRIPT_DIR = Path(__file__).resolve().parent
 sys.path.insert(0, str(SCRIPT_DIR))
 
-import download_daboss_assets as base  # noqa: E402  (same directory)
+import download_main_assets as base  # noqa: E402  (same directory)
 
 DEFAULT_OUT = "other assets"
 
