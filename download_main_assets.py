@@ -26,10 +26,10 @@ are fetched from their absolute URL but still written under the matching
 images/... path, so the result is a drop-in replacement for the CDN root.
 
 Examples:
-    ./download_daboss_assets.py
-    ./download_daboss_assets.py --version 1-39-0 --out "daboss assets"
-    ./download_daboss_assets.py --dry-run --list-files
-    ./download_daboss_assets.py --types atlas,json --jobs 16
+    ./download_main_assets.py
+    ./download_main_assets.py --version 1-39-0 --out "daboss assets"
+    ./download_main_assets.py --dry-run --list-files
+    ./download_main_assets.py --types atlas,json --jobs 16
 """
 
 from __future__ import annotations
@@ -54,7 +54,7 @@ except ImportError:  # pragma: no cover
     sys.exit("error: this script needs 'requests' (pip install requests)")
 
 REPO_ROOT = Path(__file__).resolve().parent
-DEFAULT_VERSION = "1-39-0"
+DEFAULT_VERSION = "1-39-0" # You can change this
 DEFAULT_OUT = "daboss assets"
 
 ASSET_TYPES = {"atlas", "json", "sprite", "spritesheet", "sfx", "bgm", "spine"}
